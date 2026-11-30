@@ -1,15 +1,18 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
     <head>
+        <meta charset="UTF-8">
+        <meta neme="viewport" content="width=device-width, initial-scale=1.0">
         <title>Concensionario Pegassu-Autos</title>
                 <link rel="stylesheet" href="assets/css/estilos.css">
     </head>
     <body>
         <header>
             <h1>Autos</h1>
-            <nav>
+            <nav aria-label="Principal">
                 <ul>
                     <li><a href="index.php">Inicio</a></li>
-                    <li><a href="productos.php">Autos</a></li>
+                    <li><a href="productos.php" aria-current="page">Autos</a></li>
                     <li><a href="contacto.php">Contacto</a></li>    
                 </ul>
             </nav>

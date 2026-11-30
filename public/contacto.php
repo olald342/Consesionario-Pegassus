@@ -1,15 +1,18 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
     <head>
-        <title>Mi Tienda Tec - Contacto</title>
+        <meta charset="UTF-8">
+        <meta neme="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Concensionario Pegassu - Contacto</title>
                 <link rel="stylesheet" href="assets/css/estilos.css">
     </head>
     <body>
         <header>
             <h1>Bienvenido a Mi Tienda Tec</h1>
-            <nav>
+            <nav aria-label="Principal">
                     <a href="index.php">Inicio</a>
-                    <a href="productos.php">catalogo</a>
-                    <a href="contacto.php">Contacto</a>
+                    <a href="productos.php">Autos</a>
+                    <a href="contacto.php" aria-current="page">Contacto</a>
             </nav>
         </header>
 
