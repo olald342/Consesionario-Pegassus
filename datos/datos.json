@@ -5,14 +5,52 @@
         "categoria": "Coupe",
         "precio": 299.00,
         "descripcion": "Coupe de alta velociad y alto desempeño",
-        "stock": 25
+        "stock": 25,
+        "imagen": "https://placehold.co/200x150?text=Pegassu Sec9"
     },
     {
         "id": 2,
         "nombre": "Pegassu Avan X",
         "categoria": "Deportivo",
         "precio": 899.00,
-        "descripcion": "teclado mecanico con retroiluminacion",
-        "stock": 12
+        "descripcion": "Deportivo de alto rendimiento",
+        "stock": 0,
+        "imagen": "https://placehold.co/200x150?text=Pegassu Avan X"
+    },
+    {
+        "id": 3,
+        "nombre": "Pegassu Avan S",
+        "categoria": "Coupe",
+        "precio": 299.00,
+        "descripcion": "Deportivo de alto rendimiento",
+        "stock": 25,
+        "imagen": "https://placehold.co/200x150?text=Pegassu Sec9"
+    },
+    {
+        "id": 4,
+        "nombre": "Pegassu Sec9",
+        "categoria": "Coupe",
+        "precio": 299.00,
+        "descripcion": "Coupe de alta velociad y alto desempeño",
+        "stock": 25,
+        "imagen": "https://placehold.co/200x150?text=Pegassu Sec9"
+    },
+    {
+        "id": 5,
+        "nombre": "Pegassu Sec9",
+        "categoria": "Coupe",
+        "precio": 299.00,
+        "descripcion": "Coupe de alta velociad y alto desempeño",
+        "stock": 25,
+        "imagen": "https://placehold.co/200x150?text=Pegassu Sec9"
+    },
+    {
+        "id": 6,
+        "nombre": "Pegassu Sec9",
+        "categoria": "Coupe",
+        "precio": 299.00,
+        "descripcion": "Coupe de alta velociad y alto desempeño",
+        "stock": 25,
+        "imagen": "https://placehold.co/200x150?text=Pegassu Sec9"
     }
 ]
