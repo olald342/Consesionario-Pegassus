@@ -155,7 +155,7 @@ h2{
 }
 
 .campo{
-    marrgin-botton: calc(var(--espaciado-base) *2)
+    margin-bottom: calc(var(--espaciado-base) *2)
 }
 
 label{

@@ -1,16 +1,16 @@
 [
     {
         "id": 1,
-        "nombre": "mouse inalambrico",
-        "categoria": "periféricos",
+        "nombre": "Pegassu Sec9",
+        "categoria": "Coupe",
         "precio": 299.00,
-        "descripcion": "mouse inalambrico de alta precision",
+        "descripcion": "Coupe de alta velociad y alto desempeño",
         "stock": 25
     },
     {
         "id": 2,
-        "nombre": "teclado mecanico",
-        "categoria": "periféricos",
+        "nombre": "Pegassu Avan X",
+        "categoria": "Deportivo",
         "precio": 899.00,
         "descripcion": "teclado mecanico con retroiluminacion",
         "stock": 12
