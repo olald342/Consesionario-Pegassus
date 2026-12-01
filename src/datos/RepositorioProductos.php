@@ -12,10 +12,21 @@ class RepositorioProductos
         $this->rutaArchivo = $rutaArchivo;
     }
 
-    // Paso temporal: todavía devuelve arreglos, en 2.2 devolverá objetos.
+    /** @return Producto[] */
     public function obtenerTodos(): array
     {
-        return $this->leerRegistros();
+        return $this->convertirAProductos($this->leerRegistros());
+    }
+
+    public function buscarPorId(int $id): Producto
+    {
+        foreach ($this->obtenerTodos() as $producto) {
+            if ($producto->obtenerId() === $id) {
+                return $producto;
+            }
+        }
+
+        throw new OutOfBoundsException("No existe un producto con id $id.");
     }
 
     private function leerRegistros(): array
@@ -32,5 +43,14 @@ class RepositorioProductos
         }
 
         return $registros;
+    }
+
+    /** @return Producto[] */
+    private function convertirAProductos(array $registros): array
+    {
+        return array_map(
+            fn (array $registro) => Producto::desdeArreglo($registro),
+            $registros
+        );
     }
 }

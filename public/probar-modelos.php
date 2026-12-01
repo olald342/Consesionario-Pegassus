@@ -6,6 +6,19 @@ require_once __DIR__ . '/../src/datos/RepositorioProductos.php';
 $repositorio = new RepositorioProductos(__DIR__ . '/../datos/datos.json');
 
 echo '<pre>';
-echo 'Registros leidos: ' . count($repositorio->obtenerTodos()) . "\n";
-echo 'Primer nombre: ' . $repositorio->obtenerTodos()[0]['nombre'] . "\n";
+foreach ($repositorio->obtenerTodos() as $producto) {
+    echo $producto->obtenerId() . ' | '
+       . $producto->obtenerNombre() . ' | '
+       . $producto->obtenerPrecioFormateado() . "\n";
+}
+echo '</pre>';
+
+echo '<pre>';
+echo 'Busco el id 2: ' . $repositorio->buscarPorId(2)->obtenerNombre() . "\n";
+
+try {
+    $repositorio->buscarPorId(9999);
+} catch (OutOfBoundsException $error) {
+    echo 'Busco el id 9999: ' . $error->getMessage() . "\n";
+}
 echo '</pre>';
